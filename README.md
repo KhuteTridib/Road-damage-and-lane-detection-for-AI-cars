@@ -32,7 +32,7 @@ This project uses the YOLOv8 model to detect and segment road damages from video
 
 ## Usage
 1. Place your trained YOLOv8 model weights (`best.pt`) in the project folder.
-2. Place your input video (e.g., `v5.mp4`) in the project folder.
+2. Place your input video (e.g., `p.mp4`) in the project folder.
 3. Run the detection script:
    ```sh
    python test.py
@@ -42,7 +42,7 @@ This project uses the YOLOv8 model to detect and segment road damages from video
 ## File Structure
 - `test.py` : Main script for running detection on video
 - `best.pt` : Trained YOLOv8 model weights
-- `v5.mp4` : Example input video
+- `p.mp4` : Example input video
 - `road_damage_detection.ipynb` : Jupyter notebook for experiments
 - `al road damage detection 3.v1i.yolov8/` : Dataset folder
 - `Yolo8/` : Python virtual environment (optional)
@@ -63,3 +63,4 @@ This project is for academic and research purposes.
 
 ---
 Feel free to contribute or raise issues!
+
